@@ -1,3 +1,6 @@
+> **Status: Parked / Retired**
+> This repository is parked/retired per [avd-ops decision 0034](https://avd-ops.dev/docs/decisions/0034-consolidate-control-planes-and-park-layers.html). Use [avd-ops/avd-current-state](https://github.com/avd-ops/avd-current-state), [avd-ops/avd-assess](https://github.com/avd-ops/avd-assess), and [avd-ops/avd-landing-zone](https://github.com/avd-ops/avd-landing-zone) instead.
+
 # avd-migrate â€” Single-Pool AVD Target-State Baseline Designer
 
 Part of [avd-ops](https://avd-ops.dev/), the open toolkit for Azure Virtual Desktop.
